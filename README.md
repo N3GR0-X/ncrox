@@ -1,3 +1,13 @@
+##PS: ATUALIZAÇÃO DISPONÍVEL! CASO JÁ TENHA O NCROX, USE:
+```
+ncrox-update
+```
+- se tiver complicações, desinstale o ambiente e reinstale com:
+  ```
+  git clone https://github.com/MIATSUNO/ncrox
+  ```
+
+
 # Satanachia ncrox — comandos próprios e ambiente local
 
 **Começando e testando?** Veja o [Guia de uso e plano de testes](GUIA-DE-USO-E-TESTES.md), com comandos de exemplo, permissões Android e teste de clone Git pelo atalho `pick`.
